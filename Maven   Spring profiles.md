@@ -19,7 +19,7 @@
 * mysql
 * test-data (default profile)
 
-# Example commands
+# Example Maven Commands
 * mvn clean install -Pspring-data,all-tests
 * mvn tomcat7:run-war -Pspring-data,all-wars -Dspring.profiles.active=embedded,test-data
 
