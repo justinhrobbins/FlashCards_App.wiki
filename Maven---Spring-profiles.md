@@ -23,7 +23,8 @@
 * mvn clean install -Pspring-data,all-tests
 * mvn tomcat7:run-war -Pspring-data,all-wars -Dspring.profiles.active=embedded,test-data
 
-# Webapp URLs
-* 
-*
-*
+# Webapp context URLs
+* http://localhost:8080/api/
+* http://localhost:8080/gwt/
+* http://localhost:8080/struts/
+* http://localhost:8080/apidocs/
