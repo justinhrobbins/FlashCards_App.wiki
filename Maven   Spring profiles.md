@@ -21,7 +21,7 @@
 
 # Example commands
 * mvn clean install -Pspring-data,all-tests
-* mvn tomcat7:run-war -Pspring-data,all-wars -Dspring.profiles.active=embedded,test
+* mvn tomcat7:run-war -Pspring-data,all-wars -Dspring.profiles.active=embedded,test-data
 
 # Webapp URLs
 * 
