@@ -1,0 +1,29 @@
+# Maven Profiles
+
+## Test Profiles
+* skip-tests
+* unit-tests
+* integration-tests
+* all-tests
+
+## Repository Layer Profiles
+* jpa
+* spring-data
+
+## Webapp Profiles
+* all-wars
+* api-war
+
+# Spring Profiles
+* embedded (default profile)
+* mysql
+* test-data (default profile)
+
+# Example commands
+* mvn clean install -Pspring-data,all-tests
+* mvn tomcat7:run-war -Pspring-data,all-wars -Dspring.profiles.active=embedded,test
+
+# Webapp URLs
+* 
+*
+*
