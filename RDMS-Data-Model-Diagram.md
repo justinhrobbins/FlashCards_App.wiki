@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/justinhrobbins/FlashCards_App/master/etc/Flashcards_App_EER.png)
+![](https://github.com/justinhrobbins/FlashCards_App/blob/master/etc/Flashcards_App_RDMS_EER.png)
