@@ -22,6 +22,7 @@
 # Example Maven Commands
 * mvn clean install -Pspring-data,all-tests
 * mvn tomcat7:run-war -Pspring-data,all-wars -Dspring.profiles.active=embedded,test-data
+* mvn tomcat7:run-war -Pspring-data,api-war -Dspring.profiles.active=mysql,test-data
 
 # Webapp context URLs
 * http://localhost:8080/api/
