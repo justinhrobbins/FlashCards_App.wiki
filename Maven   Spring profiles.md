@@ -23,6 +23,7 @@
 # Example Maven Commands
 ## Build commands
 * mvn clean install -Pspring-data,all-tests
+
 ## Running apps via tomcat7 plugin
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data
