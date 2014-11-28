@@ -22,7 +22,9 @@
 
 # Example Maven Commands
 ## Build commands
+* mvn clean install -Pskip-tests
 * mvn clean install -Pspring-data,all-tests
+* mvn clean install -Pjpa,all-tests
 
 ## Running apps via tomcat7 plugin
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data
