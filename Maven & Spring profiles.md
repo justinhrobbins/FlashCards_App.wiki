@@ -31,6 +31,7 @@
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data
 * mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,test-data
+* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,minimal-test-data
 * mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=mysql,test-data
 
 # Webapp context URLs
