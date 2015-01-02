@@ -23,7 +23,7 @@
 # Example Maven Commands
 ## Build commands
 * mvn clean install -Pjpa,skip-tests
-* mvn clean install -spring-data,skip-tests
+* mvn clean install -Pspring-data,skip-tests
 * mvn clean install -Pspring-data,all-tests
 * mvn clean install -Pjpa,all-tests
 
