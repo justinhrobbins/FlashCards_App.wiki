@@ -8,7 +8,7 @@
 
 ## Repository Layer Profiles
 * jpa
-* spring-data
+* spring-data (default)
 
 ## Webapp Profiles
 * all-wars
