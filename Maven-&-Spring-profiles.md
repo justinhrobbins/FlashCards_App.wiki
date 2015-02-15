@@ -6,33 +6,41 @@
 * integration-tests
 * all-tests
 
-## Repository Layer Profiles
-* jpa
-* spring-data (default)
-
 ## Webapp Profiles
 * all-wars
 * api-war
 
 # Spring Profiles
+## Database Profiles
 * embedded (default profile) (uses an embedded h2 database)
 * mysql
+
+## Test Data Profiles
 * test-data (default profile) (creates sample Flashcards, Tags, User)
 * minimal-test-data (creates a User record only)
 
+## Repository Layer Profiles
+* spring-data (default profile)
+* jpa
+
 # Example Maven Commands
 ## Build commands
-* mvn clean install -Pjpa,skip-tests
-* mvn clean install -Pspring-data,skip-tests
-* mvn clean install -Pspring-data,all-tests
-* mvn clean install -Pjpa,all-tests
+* mvn clean install -Pskip-tests
+* mvn clean install -Pall-tests
 
 ## Running apps via tomcat7 plugin
-* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data
-* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,test-data
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,minimal-test-data
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=mysql,test-data
+### Loads all the wars in Tomcat 
+* mvn tomcat7:run-war -Pall-wars
+* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data,jpa
+* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,spring-data
+* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,jpa
+## Loads only the API war in Tomcat
+* mvn tomcat7:run-war -Papi-war
+* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,test-data,jpa
+* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,minimal-test-data,spring-data
+* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,minimal-test-data,jpa
+* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=mysql,test-data,spring-data
+* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=mysql,test-data,jpa
 
 # Webapp context URLs
 * http://localhost:8080/api/
