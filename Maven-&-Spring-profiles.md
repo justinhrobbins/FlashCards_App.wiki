@@ -22,6 +22,7 @@
 ## Repository Layer Profiles
 * spring-data (default profile)
 * jpa
+* cassandra
 
 # Example Maven Commands
 ## Build commands
@@ -34,6 +35,7 @@
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data,jpa
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,spring-data
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,jpa
+* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=cassandra
 ## Loads only the API war in Tomcat
 * mvn tomcat7:run-war -Papi-war
 * mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,test-data,jpa
@@ -41,7 +43,7 @@
 * mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,minimal-test-data,jpa
 * mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=mysql,test-data,spring-data
 * mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=mysql,test-data,jpa
-
+* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=cassandra
 # Webapp context URLs
 * http://localhost:8080/api/
 * http://localhost:8080/gwt/
