@@ -24,6 +24,10 @@
 * jpa
 * cassandra
 
+## Security Profiles
+* security-http (default profile) (uses Basic Auth)
+* security-oauth
+
 # Example Maven Commands
 ## Build commands
 * mvn clean install -Pskip-tests
@@ -32,19 +36,20 @@
 ## Running apps via tomcat7 plugin
 ### Loads all the wars in Tomcat 
 * mvn tomcat7:run-war -Pall-wars
-* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data,jpa
-* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,spring-data
-* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,jpa
-* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=cassandra
+* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data,jpa,security-http
+* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,spring-data,security-http
+* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,jpa,security-http
+* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=cassandra,security-http
 
 ## Loads only the API war in Tomcat
-* mvn tomcat7:run-war -Papi-war
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,test-data,jpa
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,minimal-test-data,spring-data
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=embedded,minimal-test-data,jpa
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=mysql,test-data,spring-data
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=mysql,test-data,jpa
-* mvn tomcat7:run-war -Papi-war -Dspring.profiles.active=cassandra
+* mvn tomcat7:run-war -Papi-war -Pskip-tests
+* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=embedded,test-data,jpa,security-http
+* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=embedded,test-data,spring-data,security-oauth
+* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=embedded,minimal-test-data,spring-data,security-http
+* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=embedded,minimal-test-data,jpa,security-http
+* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=mysql,test-data,spring-data,security-http
+* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=mysql,test-data,jpa,security-http
+* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=cassandra,security-http
 
 # Webapp context URLs
 * http://localhost:8080/api/
