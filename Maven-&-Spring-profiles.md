@@ -39,7 +39,7 @@
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,test-data,jpa,security-http
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,spring-data,security-http
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,jpa,security-http
-* mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=cassandra,security-http
+* mvn tomcat7:run-war -Pall-wars -Pskip-tests -Dspring.profiles.active=cassandra,security-http
 
 ## Loads only the API war in Tomcat
 * mvn tomcat7:run-war -Papi-war -Pskip-tests
