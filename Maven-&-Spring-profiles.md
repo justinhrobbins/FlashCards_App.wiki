@@ -36,12 +36,15 @@
 ## Running apps via tomcat7 plugin
 ### Loads all the wars in Tomcat 
 * mvn tomcat7:run-war -Pall-wars
-#### JPA
+
+JPA
 * mvn tomcat7:run-war -Pall-wars -Pskip-tests -Dspring.profiles.active=embedded,test-data,jpa,security-http
 * mvn tomcat7:run-war -Pall-wars -Pskip-tests -Dspring.profiles.active=embedded,minimal-test-data,jpa,security-http
-#### Spring Data
+
+Spring Data
 * mvn tomcat7:run-war -Pall-wars -Dspring.profiles.active=embedded,minimal-test-data,spring-data,security-http
-#### Cassandra
+
+Cassandra
 * mvn tomcat7:run-war -Pall-wars -Pskip-tests -Dspring.profiles.active=cassandra,security-http
 
 ## Loads only the API war in Tomcat
