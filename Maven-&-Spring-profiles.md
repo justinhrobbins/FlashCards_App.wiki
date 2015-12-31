@@ -55,7 +55,7 @@ Cassandra
 * mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=embedded,minimal-test-data,jpa,security-http
 * mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=mysql,test-data,spring-data,security-http
 * mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=mysql,test-data,jpa,security-http
-* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=cassandra,security-http
+* mvn tomcat7:run-war -Papi-war -Pskip-tests -Dspring.profiles.active=cassandra,minimal-test-data,security-http
 
 # Webapp context URLs
 * http://localhost:8080/api/
