@@ -2,6 +2,6 @@ CREATE DATABASE flashcardapp_db;
 
 CREATE USER 'flashcarduser'@'localhost' IDENTIFIED BY 'flashcard';
 
-GRANT ALL PRIVILEGES ON flashcardapp_db.* TO 'flashcarduser'@'%' WITH GRANT OPTION;
+GRANT ALL ON flashcardapp_db.* TO 'flashcarduser'@'localhost';
 
 FLUSH PRIVILEGES;
